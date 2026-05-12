@@ -41,5 +41,5 @@ To leverage data analytics to improve business performance, financial control, a
 
 ## 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/okeopeyemioluwafemi
-- GitHub: https://github.com/okeopeyemi
+- GitHub: https://github.com/Opeyemi-Oke
 - https://datascienceportfol.io/okeopeyemi
