@@ -1,6 +1,6 @@
 # Hi, I'm Opeyemi 👋
 
-## Data Analyst | Financial & Business Analysis | Excel • SQL • Power BI • Tableau
+## Data Analyst | Financial, Operational & Business Analysis | Excel • SQL • Power BI • Tableau • Python
 
 I am a Data Analyst with experience in **finance, credit control, bid & documentation, and business operations**.  
 I specialize in turning data into clear insights that support business decisions, performance tracking, and financial control.
@@ -23,7 +23,7 @@ Explored customer demographics and purchasing behavior to understand key drivers
 Analyzed student records to identify patterns in performance, attendance, and data quality.
 
 ## Tools & Skills
-- SQL (Data extraction, joins, analysis)
+- SQL (Data extraction, joins, aggregation,analysis)
 - Excel (Reporting, pivot tables, dashboards)
 - Power BI (Interactive dashboards & KPIs)
 - Python (basic)
@@ -41,5 +41,12 @@ To leverage data analytics to improve business performance, financial control, a
 
 ## 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/okeopeyemioluwafemi
+  
 - GitHub: https://github.com/Opeyemi-Oke
-- https://datascienceportfol.io/okeopeyemi
+          https://github.com/Opeyemi-Oke/coffee-shop-sales-performance-analysis
+          https://github.com/Opeyemi-Oke/customer-purchase-behavior-analysis
+          https://github.com/Opeyemi-Oke/student-information-system-sql
+
+- Portfolio: https://datascienceportfol.io/okeopeyemi
+  
+- Gmail: okeopeyemi03@gmail.com
