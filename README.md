@@ -23,7 +23,7 @@ Explored customer demographics and purchasing behavior to understand key drivers
 Analyzed student records to identify patterns in performance, attendance, and data quality.
 
 ## Tools & Skills
-- SQL (Data extraction, joins, aggregation,analysis)
+- SQL (Data extraction, joins, aggregations, analysis)
 - Excel (Reporting, pivot tables, dashboards)
 - Power BI (Interactive dashboards & KPIs)
 - Python (basic)
@@ -39,14 +39,20 @@ Analyzed student records to identify patterns in performance, attendance, and da
 ## 🎯 Goal
 To leverage data analytics to improve business performance, financial control, and decision-making processes.
 
+
 ## 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/okeopeyemioluwafemi
   
-- GitHub: https://github.com/Opeyemi-Oke
-          https://github.com/Opeyemi-Oke/coffee-shop-sales-performance-analysis
-          https://github.com/Opeyemi-Oke/customer-purchase-behavior-analysis
-          https://github.com/Opeyemi-Oke/student-information-system-sql
+- GitHub:
+https://github.com/Opeyemi-Oke
+
+https://github.com/Opeyemi-Oke/coffee-shop-sales-performance-analysis
+
+https://github.com/Opeyemi-Oke/customer-purchase-behavior-analysis
+          
+https://github.com/Opeyemi-Oke/student-information-system-sql
 
 - Portfolio: https://datascienceportfol.io/okeopeyemi
   
-- Gmail: okeopeyemi03@gmail.com
+- Gmail:
+okeopeyemi03@gmail.com
